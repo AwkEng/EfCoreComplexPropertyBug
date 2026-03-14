@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.5.11605.296 insiders
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EfCoreComplexPropertyBug", "EfCoreComplexPropertyBug.csproj", "{A265A186-4212-C262-5C47-A3CB80B3C70C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A265A186-4212-C262-5C47-A3CB80B3C70C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A265A186-4212-C262-5C47-A3CB80B3C70C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A265A186-4212-C262-5C47-A3CB80B3C70C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A265A186-4212-C262-5C47-A3CB80B3C70C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {43C6C5BC-B12A-4A2E-A67D-8CBA0132921A}
+	EndGlobalSection
+EndGlobal
